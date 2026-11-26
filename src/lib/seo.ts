@@ -47,7 +47,7 @@ export const softwareAppLd = () => ({
   '@context': 'https://schema.org',
   '@type': 'SoftwareApplication',
   name: BRAND.appName,
-  operatingSystem: 'iOS',
+  operatingSystem: 'iOS, Android',
   applicationCategory: 'MultimediaApplication',
   description: BRAND.description,
   url: `${SITE_URL}${BASE_PATH}/`,

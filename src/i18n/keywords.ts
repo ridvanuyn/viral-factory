@@ -126,7 +126,7 @@ export const keywordPages: Record<KeywordLocale, Record<KeywordTopicId, KeywordP
       intro: "Most small businesses can't justify an agency retainer or a produced ad shoot for every offer they want to test, which usually means they simply don't advertise on short-form video at all. An AI video ad generator removes the production cost from the equation, so testing a new angle costs a few minutes and a handful of credits instead of a production budget.",
       sections: [
         { h: 'What a small business actually needs', p: "Speed and volume matter more than a single perfect ad: the businesses that win on TikTok and Reels are the ones testing five angles a week, not the ones spending a month on one polished spot. A generator that goes from a plain description of the business to a finished vertical video removes the bottleneck entirely." },
-        { h: 'From offer to posted ad', p: 'Describe the product or the offer in the Short video ad or Creator testimonial studio, review the storyboard it drafts, and export a ready-to-post vertical video with a hook, body and call to action — then schedule it straight to TikTok, Instagram or YouTube without leaving the app.' },
+        { h: 'From offer to posted ad', p: 'Describe the product or the offer in the Short video ad or Creator testimonial studio, review the storyboard it drafts, and export a ready-to-post vertical video with a hook, body and call to action — then post it to TikTok, Instagram or YouTube yourself.' },
       ],
       bulletsHeading: 'A good fit for:',
       bullets: [
@@ -312,7 +312,7 @@ export const keywordPages: Record<KeywordLocale, Record<KeywordTopicId, KeywordP
       intro: 'Die meisten kleinen Unternehmen können sich weder eine Agentur noch einen produzierten Ad-Dreh für jedes Angebot leisten — meist heißt das schlicht: keine Werbung auf Kurzvideo-Plattformen. Ein KI-Werbevideo-Generator nimmt die Produktionskosten aus der Gleichung.',
       sections: [
         { h: 'Was ein kleines Unternehmen wirklich braucht', p: 'Tempo und Volumen zählen mehr als ein einzelner perfekter Ad: Wer auf TikTok und Reels gewinnt, testet fünf Winkel pro Woche, statt einen Monat an einem polierten Spot zu arbeiten. Ein Generator, der von einer einfachen Unternehmensbeschreibung direkt zu einem fertigen vertikalen Video kommt, beseitigt diesen Engpass komplett.' },
-        { h: 'Vom Angebot zum veröffentlichten Ad', p: 'Beschreibe Produkt oder Angebot im Studio Kurzer Video-Ad oder Creator-Testimonial, prüfe das entworfene Storyboard und exportiere ein postfertiges vertikales Video — dann plane es direkt für TikTok, Instagram oder YouTube, ohne die App zu verlassen.' },
+        { h: 'Vom Angebot zum veröffentlichten Ad', p: 'Beschreibe Produkt oder Angebot im Studio Kurzer Video-Ad oder Creator-Testimonial, prüfe das entworfene Storyboard und exportiere ein postfertiges vertikales Video — dann poste es selbst auf TikTok, Instagram oder YouTube.' },
       ],
       bulletsHeading: 'Gut geeignet für:',
       bullets: [
@@ -323,7 +323,7 @@ export const keywordPages: Record<KeywordLocale, Record<KeywordTopicId, KeywordP
       ],
       faqs: [
         { q: 'Brauche ich Schnittsoftware?', a: 'Nein — das Video wird in der App generiert, geprüft und exportiert; nichts zusätzlich zu installieren.' },
-        { q: 'Kann ich direkt auf meine Unternehmens-Accounts posten?', a: 'Ja — verbinde TikTok, Instagram oder YouTube zum Planen und Veröffentlichen, oder nutze den Assistenten, wenn eine Plattform manuelles Posten erfordert.' },
+        { q: 'Kann ich direkt auf meine Unternehmens-Accounts posten?', a: 'Die App speichert das fertige Video auf deinem Handy und führt dich durch das Posten auf deinem TikTok-, Instagram- oder YouTube-Konto.' },
       ],
       cta: 'Deinen ersten Ad generieren',
     },
@@ -498,7 +498,7 @@ export const keywordPages: Record<KeywordLocale, Record<KeywordTopicId, KeywordP
       intro: "La plupart des petites entreprises ne peuvent justifier ni un forfait agence ni un tournage produit pour chaque offre qu'elles veulent tester. Un générateur de pubs vidéo par IA retire le coût de production de l'équation.",
       sections: [
         { h: "Ce dont une petite entreprise a vraiment besoin", p: "La rapidité et le volume comptent plus qu'une seule pub parfaite : les entreprises qui gagnent sur TikTok et Reels sont celles qui testent cinq angles par semaine. Un générateur qui va d'une simple description à une vidéo verticale terminée supprime ce goulot d'étranglement." },
-        { h: 'De l\'offre à la pub publiée', p: "Décrivez le produit ou l'offre dans le studio Pub vidéo courte ou Témoignage créateur, vérifiez le storyboard proposé, et exportez une vidéo verticale prête à publier — puis planifiez-la directement sur TikTok, Instagram ou YouTube." },
+        { h: 'De l\'offre à la pub publiée', p: "Décrivez le produit ou l'offre dans le studio Pub vidéo courte ou Témoignage créateur, vérifiez le storyboard proposé, et exportez une vidéo verticale prête à publier — puis publiez-la vous-même sur TikTok, Instagram ou YouTube." },
       ],
       bulletsHeading: 'Idéal pour :',
       bullets: [
@@ -509,7 +509,7 @@ export const keywordPages: Record<KeywordLocale, Record<KeywordTopicId, KeywordP
       ],
       faqs: [
         { q: "Ai-je besoin d'un logiciel de montage ?", a: "Non — la vidéo est générée, vérifiée et exportée dans l'app ; rien d'autre à installer." },
-        { q: 'Puis-je publier directement sur mes comptes professionnels ?', a: 'Oui — connectez TikTok, Instagram ou YouTube pour planifier et publier, ou utilisez le flux assisté.' },
+        { q: 'Puis-je publier directement sur mes comptes professionnels ?', a: 'L’app enregistre la vidéo terminée sur votre téléphone et vous guide pour la publier vous-même sur votre compte TikTok, Instagram ou YouTube.' },
       ],
       cta: 'Générer votre première pub',
     },
@@ -684,7 +684,7 @@ export const keywordPages: Record<KeywordLocale, Record<KeywordTopicId, KeywordP
       intro: 'La mayoría de las pequeñas empresas no pueden justificar una agencia ni un rodaje producido para cada oferta que quieren probar. Un generador de anuncios en vídeo con IA elimina el coste de producción de la ecuación.',
       sections: [
         { h: 'Lo que realmente necesita una pequeña empresa', p: 'La velocidad y el volumen importan más que un solo anuncio perfecto: los negocios que ganan en TikTok y Reels prueban cinco ángulos a la semana. Un generador que va de una descripción a un vídeo terminado elimina ese cuello de botella.' },
-        { h: 'De la oferta al anuncio publicado', p: 'Describe el producto en el estudio Anuncio en vídeo corto o Testimonio de creador, revisa el storyboard, y exporta un vídeo vertical listo para publicar — luego prográmalo en TikTok, Instagram o YouTube.' },
+        { h: 'De la oferta al anuncio publicado', p: 'Describe el producto en el estudio Anuncio en vídeo corto o Testimonio de creador, revisa el storyboard, y exporta un vídeo vertical listo para publicar — luego publícalo tú mismo en TikTok, Instagram o YouTube.' },
       ],
       bulletsHeading: 'Encaja bien para:',
       bullets: [
@@ -695,7 +695,7 @@ export const keywordPages: Record<KeywordLocale, Record<KeywordTopicId, KeywordP
       ],
       faqs: [
         { q: '¿Necesito software de edición?', a: 'No — el vídeo se genera, revisa y exporta dentro de la app.' },
-        { q: '¿Puedo publicar directamente en las cuentas de mi negocio?', a: 'Sí — conecta TikTok, Instagram o YouTube, o usa el flujo asistido.' },
+        { q: '¿Puedo publicar directamente en las cuentas de mi negocio?', a: 'La app guarda el vídeo terminado en tu teléfono y te guía para publicarlo tú mismo en tu cuenta de TikTok, Instagram o YouTube.' },
       ],
       cta: 'Genera tu primer anuncio',
     },
@@ -870,7 +870,7 @@ export const keywordPages: Record<KeywordLocale, Record<KeywordTopicId, KeywordP
       intro: "La maggior parte delle piccole imprese non può giustificare un'agenzia né un girato prodotto per ogni offerta da testare. Un generatore di video pubblicitari con IA elimina il costo di produzione dall'equazione.",
       sections: [
         { h: "Ciò di cui una piccola impresa ha davvero bisogno", p: "Velocità e volume contano più di un singolo annuncio perfetto: le attività che vincono su TikTok e Reels testano cinque angoli a settimana. Un generatore che va da una descrizione a un video finito elimina questo collo di bottiglia." },
-        { h: "Dall'offerta all'annuncio pubblicato", p: "Descrivi il prodotto nello studio Video ad breve o Testimonianza creator, controlla lo storyboard proposto, ed esporta un video verticale pronto da pubblicare — poi pianificalo su TikTok, Instagram o YouTube." },
+        { h: "Dall'offerta all'annuncio pubblicato", p: "Descrivi il prodotto nello studio Video ad breve o Testimonianza creator, controlla lo storyboard proposto, ed esporta un video verticale pronto da pubblicare — poi pubblicalo tu stesso su TikTok, Instagram o YouTube." },
       ],
       bulletsHeading: 'Adatto a:',
       bullets: [
@@ -881,7 +881,7 @@ export const keywordPages: Record<KeywordLocale, Record<KeywordTopicId, KeywordP
       ],
       faqs: [
         { q: 'Serve un software di montaggio?', a: "No — il video viene generato, controllato ed esportato dentro l'app." },
-        { q: 'Posso pubblicare direttamente sugli account della mia attività?', a: 'Sì — collega TikTok, Instagram o YouTube, oppure usa il flusso assistito.' },
+        { q: 'Posso pubblicare direttamente sugli account della mia attività?', a: 'L’app salva il video finito sul telefono e ti guida a pubblicarlo tu stesso sul tuo account TikTok, Instagram o YouTube.' },
       ],
       cta: 'Genera il tuo primo annuncio',
     },

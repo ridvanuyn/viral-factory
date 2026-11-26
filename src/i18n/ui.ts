@@ -95,11 +95,11 @@ export const ui: Record<Locale, Dict> = {
       finalSub: 'Free to download. Generating content uses credits — subscribe (weekly, monthly or yearly) or buy credit packs as you go.',
     },
     faqHome: [
-      { q: 'What is Viral Factory?', a: 'Viral Factory is an iOS app that turns a prompt, a photo, or a reel link into ready-to-post short-form content — faceless reels, UGC-style ads, swipe carousels, cinematic shorts, a consistent AI character, and face-in-scene cameos.' },
+      { q: 'What is Viral Factory?', a: 'Viral Factory is a mobile app for iOS and Android that turns a prompt, a photo, or a reel link into ready-to-post short-form content — faceless reels, UGC-style ads, swipe carousels, cinematic shorts, a consistent AI character, and face-in-scene cameos.' },
       { q: 'Is Viral Factory free?', a: 'The app is free to download, but new users start with no credits. Generating content uses credits that come from a subscription (weekly, monthly or yearly) or from credit packs you can buy separately. Exact costs are shown in the app before you generate.' },
       { q: 'Do I need to show my face?', a: 'No — most studios (short video ads, swipe posts, cinematic shorts) never need a face at all. If you do want to appear, Cameo and the AI character studio are built for that, starting from a single reference photo you control.' },
       { q: 'Can I really remake a reel I saw somewhere else?', a: 'Yes — paste a link or upload a screen recording and Viral Factory rebuilds the structure, pacing and hook with your own product or message in place of the original.' },
-      { q: 'Can I post directly to TikTok, Instagram and YouTube?', a: "The app saves your finished video or carousel to your phone and walks you through posting it yourself: it prepares the caption and media and hands off to the platform's own app. We don't claim automatic posting to your accounts." },
+      { q: 'Can I post directly to TikTok, Instagram and YouTube?', a: "The app saves your finished video or carousel to your phone and walks you through posting it yourself: it prepares the caption and media and hands off to the platform's own app." },
       { q: 'What languages does the app support?', a: 'English, German, French, Spanish, Italian, Portuguese, Turkish, Japanese, Korean, Arabic and Hindi.' },
     ],
     footer: {
@@ -127,7 +127,7 @@ export const ui: Record<Locale, Dict> = {
       heroTitleAccent: 'aus einer Idee.',
       heroSub:
         'Viral Factory macht aus einem Prompt, einem Foto oder einem Reel, das dir gefallen hat, fertigen Kurzvideo- und Karussell-Content für TikTok, Instagram und YouTube — ohne Kamera, ohne Team, ohne Schnittprogramm.',
-      trust: 'iOS · 11 Sprachen · direktes Posten auf TikTok, Instagram und YouTube',
+      trust: 'iOS und Android · 11 Sprachen · Export, bereit zum Posten auf TikTok, Instagram und YouTube',
       featuresH: 'Acht Wege, loszulegen',
       featuresSub: 'Jedes Studio folgt demselben einfachen Ablauf: beschreiben, prüfen, posten.',
       features: [
@@ -145,24 +145,24 @@ export const ui: Record<Locale, Dict> = {
       workflow: [
         { name: '10 frische Hooks pro Tag', description: 'Jeden Morgen zehn neue Hooks und zehn Formate in der App — eins antippen und ein halbfertiges Projekt startet direkt.' },
         { name: 'Prüfen vor dem Rendern', description: 'Jedes Szenenbild freigeben, bearbeiten oder neu generieren, bevor daraus ein Video wird — keine Überraschungen im fertigen Clip.' },
-        { name: 'Überall posten', description: 'Fertigen Post für TikTok, Instagram und YouTube planen, oder per Ein-Tipp-Assistent posten, wenn eine Plattform keine direkte Veröffentlichung erlaubt.' },
+        { name: 'Überall posten', description: 'Fertigen Post auf dem Handy speichern und mit geführter Übergabe selbst auf TikTok, Instagram oder YouTube posten.' },
       ],
       howTitle: 'Von der Idee zum Export in drei Schritten',
       howSub: 'Derselbe Ablauf hinter jedem Studio.',
       steps: [
         'Beschreibe, was du machen willst, oder tippe einen der heutigen Hooks an.',
         'Storyboard und generierte Szenen prüfen — alles bearbeiten oder neu generieren, bevor es zum Video wird.',
-        'Postfertige Datei exportieren oder direkt für TikTok, Instagram oder YouTube einplanen.',
+        'Postfertige Datei exportieren und auf TikTok, Instagram oder YouTube posten.',
       ],
       finalH: 'Den heutigen Post in den nächsten fünf Minuten fertigstellen.',
-      finalSub: 'Kostenlos zum Download. Das Erstellen von Inhalten verbraucht Credits — Abo mit monatlichem Guthaben oder Credits einzeln dazukaufen.',
+      finalSub: 'Kostenlos zum Download. Das Erstellen von Inhalten verbraucht Credits — Abo (wöchentlich, monatlich oder jährlich) abschließen oder Credit-Pakete dazukaufen.',
     },
     faqHome: [
-      { q: 'Was ist Viral Factory?', a: 'Viral Factory ist eine iOS-App, die aus einem Prompt, einem Foto oder einem Reel-Link fertigen Kurzform-Content macht — gesichtslose Reels, UGC-Ads, Swipe-Karussells, Cinematic Shorts, einen durchgängigen KI-Charakter und Cameo-Auftritte mit echtem Gesicht.' },
-      { q: 'Ist Viral Factory kostenlos?', a: 'Die App ist kostenlos im Download. Das Erstellen von Inhalten verbraucht Credits: Abos enthalten ein monatliches Guthaben, zusätzlich lassen sich Credit-Pakete einzeln kaufen. Die genauen Kosten zeigt die App vor jeder Generierung.' },
+      { q: 'Was ist Viral Factory?', a: 'Viral Factory ist eine App für iOS und Android, die aus einem Prompt, einem Foto oder einem Reel-Link fertigen Kurzform-Content macht — gesichtslose Reels, UGC-Ads, Swipe-Karussells, Cinematic Shorts, einen durchgängigen KI-Charakter und Cameo-Auftritte mit echtem Gesicht.' },
+      { q: 'Ist Viral Factory kostenlos?', a: 'Die App ist kostenlos im Download, neue Nutzer starten aber ohne Credits. Das Erstellen von Inhalten verbraucht Credits, die aus einem Abo (wöchentlich, monatlich oder jährlich) oder aus einzeln gekauften Credit-Paketen stammen. Die genauen Kosten zeigt die App vor jeder Generierung.' },
       { q: 'Muss ich mein Gesicht zeigen?', a: 'Nein — die meisten Studios (Video-Ads, Swipe-Posts, Cinematic Shorts) brauchen überhaupt kein Gesicht. Wer auftreten möchte, nutzt Cameo oder den KI-Charakter, ausgehend von einem selbst gewählten Referenzfoto.' },
       { q: 'Kann ich wirklich ein Reel nachbauen, das ich woanders gesehen habe?', a: 'Ja — Link einfügen oder Bildschirmaufnahme hochladen, und Viral Factory baut Struktur, Timing und Hook nach, mit deinem eigenen Produkt oder deiner Botschaft anstelle des Originals.' },
-      { q: 'Kann ich direkt auf TikTok, Instagram und YouTube posten?', a: 'Ja — ein Konto verbinden, um automatisch zu planen und zu veröffentlichen, wo die Plattform das erlaubt, oder den integrierten Assistenten nutzen: Die App bereitet Caption und Medien vor und übergibt an die jeweilige Plattform-App, wenn keine direkte API verfügbar ist.' },
+      { q: 'Kann ich direkt auf TikTok, Instagram und YouTube posten?', a: 'Die App speichert dein fertiges Video oder Karussell auf dem Handy und führt dich durch das Posten auf TikTok, Instagram oder YouTube: Sie bereitet Caption und Medien vor und übergibt an die jeweilige Plattform-App.' },
       { q: 'Welche Sprachen unterstützt die App?', a: 'Englisch, Deutsch, Französisch, Spanisch, Italienisch, Portugiesisch, Türkisch, Japanisch, Koreanisch, Arabisch und Hindi.' },
     ],
     footer: {
@@ -190,7 +190,7 @@ export const ui: Record<Locale, Dict> = {
       heroTitleAccent: "à partir d'une seule idée.",
       heroSub:
         "Viral Factory transforme un prompt, une photo ou un reel que vous avez aimé en vidéos courtes et carrousels prêts à publier pour TikTok, Instagram et YouTube — sans caméra, sans équipe, sans logiciel de montage.",
-      trust: 'iOS · 11 langues · publication directe sur TikTok, Instagram et YouTube',
+      trust: 'iOS et Android · 11 langues · export prêt à publier sur TikTok, Instagram et YouTube',
       featuresH: 'Huit façons de commencer',
       featuresSub: 'Chaque studio suit le même principe simple : décrire, vérifier, publier.',
       features: [
@@ -208,24 +208,24 @@ export const ui: Record<Locale, Dict> = {
       workflow: [
         { name: '10 accroches par jour', description: 'Chaque matin, dix nouvelles accroches et dix formats dans l’app — touchez-en une pour démarrer un projet déjà à moitié écrit.' },
         { name: 'Validation avant le rendu', description: 'Approuvez, modifiez ou régénérez l’image de chaque scène avant qu’elle ne devienne une vidéo, sans mauvaise surprise au montage final.' },
-        { name: 'Publier partout', description: 'Planifiez un post terminé sur TikTok, Instagram et YouTube, ou utilisez l’assistant de publication en un geste quand une plateforme ne permet pas la publication directe.' },
+        { name: 'Publier partout', description: 'Enregistrez un post terminé sur votre téléphone et publiez-le vous-même sur TikTok, Instagram ou YouTube, avec un guidage pas à pas.' },
       ],
       howTitle: "De l'idée à l'export, en trois étapes",
       howSub: 'Le même principe derrière chaque studio.',
       steps: [
         "Décrivez ce que vous voulez créer, ou touchez l'une des accroches du jour.",
         "Vérifiez le storyboard et les scènes générées — modifiez ou régénérez avant que ça ne devienne une vidéo.",
-        'Exportez un fichier prêt à publier, ou planifiez-le directement sur TikTok, Instagram ou YouTube.',
+        'Exportez un fichier prêt à publier, puis publiez-le sur TikTok, Instagram ou YouTube.',
       ],
       finalH: "Terminez le post du jour dans les cinq prochaines minutes.",
-      finalSub: 'Téléchargement gratuit. Générer du contenu consomme des crédits — abonnez-vous pour un quota mensuel ou achetez des crédits à la demande.',
+      finalSub: 'Téléchargement gratuit. Générer du contenu consomme des crédits — abonnez-vous (hebdomadaire, mensuel ou annuel) ou achetez des packs de crédits.',
     },
     faqHome: [
-      { q: 'Qu’est-ce que Viral Factory ?', a: "Viral Factory est une app iOS qui transforme un prompt, une photo ou un lien de reel en contenu court prêt à publier — reels sans visage, pubs façon UGC, carrousels, courts-métrages cinématiques, un personnage IA cohérent, et des cameos avec un vrai visage." },
-      { q: 'Viral Factory est-elle gratuite ?', a: 'L’app est gratuite au téléchargement. Générer du contenu consomme des crédits : les abonnements incluent un quota mensuel, et des packs de crédits peuvent aussi être achetés séparément. Le coût exact est affiché dans l’app avant chaque génération.' },
+      { q: 'Qu’est-ce que Viral Factory ?', a: "Viral Factory est une app iOS et Android qui transforme un prompt, une photo ou un lien de reel en contenu court prêt à publier — reels sans visage, pubs façon UGC, carrousels, courts-métrages cinématiques, un personnage IA cohérent, et des cameos avec un vrai visage." },
+      { q: 'Viral Factory est-elle gratuite ?', a: 'L’app est gratuite à télécharger, mais les nouveaux utilisateurs démarrent sans crédits. Générer du contenu consomme des crédits, fournis par un abonnement (hebdomadaire, mensuel ou annuel) ou par des packs de crédits achetés séparément. Le coût exact est affiché dans l’app avant chaque génération.' },
       { q: 'Dois-je montrer mon visage ?', a: 'Non — la plupart des studios (pubs vidéo, posts carrousel, courts-métrages) ne nécessitent aucun visage. Pour apparaître, Cameo et le personnage IA partent d’une simple photo de référence que vous choisissez.' },
       { q: 'Puis-je vraiment reproduire un reel vu ailleurs ?', a: 'Oui — collez un lien ou importez un enregistrement d’écran, et Viral Factory reconstruit la structure, le rythme et l’accroche avec votre propre produit ou message à la place de l’original.' },
-      { q: 'Puis-je publier directement sur TikTok, Instagram et YouTube ?', a: 'Oui — connectez un compte pour planifier et publier automatiquement là où la plateforme le permet, ou utilisez le flux assisté intégré : l’app prépare la légende et les médias puis transmet à l’app de la plateforme quand une API directe n’est pas disponible.' },
+      { q: 'Puis-je publier directement sur TikTok, Instagram et YouTube ?', a: 'L’app enregistre votre vidéo ou carrousel terminé sur votre téléphone et vous guide pour le publier vous-même sur TikTok, Instagram ou YouTube : elle prépare la légende et les médias puis transmet à l’app de la plateforme.' },
       { q: 'Quelles langues l’app prend-elle en charge ?', a: 'Anglais, allemand, français, espagnol, italien, portugais, turc, japonais, coréen, arabe et hindi.' },
     ],
     footer: {
@@ -253,7 +253,7 @@ export const ui: Record<Locale, Dict> = {
       heroTitleAccent: 'a partir de una sola idea.',
       heroSub:
         'Viral Factory convierte un prompt, una foto o un reel que te gustó en vídeo corto y carruseles listos para publicar en TikTok, Instagram y YouTube — sin cámara, sin equipo, sin programas de edición.',
-      trust: 'iOS · 11 idiomas · publica directamente en TikTok, Instagram y YouTube',
+      trust: 'iOS y Android · 11 idiomas · exporta listo para publicar en TikTok, Instagram y YouTube',
       featuresH: 'Ocho formas de empezar',
       featuresSub: 'Cada estudio sigue el mismo flujo simple: describir, revisar, publicar.',
       features: [
@@ -271,24 +271,24 @@ export const ui: Record<Locale, Dict> = {
       workflow: [
         { name: '10 ganchos nuevos al día', description: 'Cada mañana, diez ganchos y diez formatos nuevos en la app — toca uno para empezar un proyecto ya medio escrito.' },
         { name: 'Revisión antes del render', description: 'Aprueba, edita o regenera la imagen de cada escena antes de que se convierta en vídeo, sin sorpresas en el resultado final.' },
-        { name: 'Publica en todas partes', description: 'Programa una publicación terminada en TikTok, Instagram y YouTube, o usa el asistente de un toque cuando una plataforma no permita publicar directamente.' },
+        { name: 'Publica en todas partes', description: 'Guarda una publicación terminada en el teléfono y publícala tú mismo en TikTok, Instagram o YouTube con una transferencia guiada.' },
       ],
       howTitle: 'De la idea a la exportación, en tres pasos',
       howSub: 'El mismo flujo detrás de cada estudio.',
       steps: [
         'Describe lo que quieres crear, o toca uno de los ganchos de hoy.',
         'Revisa el storyboard y las escenas generadas — edita o regenera cualquier cosa antes de que se convierta en vídeo.',
-        'Exporta un archivo listo para publicar, o prográmalo directamente en TikTok, Instagram o YouTube.',
+        'Exporta un archivo listo para publicar y publícalo en TikTok, Instagram o YouTube.',
       ],
       finalH: 'Termina la publicación de hoy en los próximos cinco minutos.',
-      finalSub: 'Descarga gratis. Generar contenido consume créditos — suscríbete para una asignación mensual o compra créditos cuando los necesites.',
+      finalSub: 'Descarga gratis. Generar contenido consume créditos — suscríbete (semanal, mensual o anual) o compra paquetes de créditos.',
     },
     faqHome: [
-      { q: '¿Qué es Viral Factory?', a: 'Viral Factory es una app de iOS que convierte un prompt, una foto o un enlace de reel en contenido corto listo para publicar — reels sin rostro, anuncios estilo UGC, carruseles, cortos cinematográficos, un personaje de IA coherente y cameos con tu propio rostro.' },
-      { q: '¿Viral Factory es gratis?', a: 'La app es gratuita para descargar. Generar contenido consume créditos: las suscripciones incluyen una asignación mensual, y también puedes comprar paquetes de créditos por separado. El coste exacto se muestra en la app antes de generar.' },
+      { q: '¿Qué es Viral Factory?', a: 'Viral Factory es una app de iOS y Android que convierte un prompt, una foto o un enlace de reel en contenido corto listo para publicar — reels sin rostro, anuncios estilo UGC, carruseles, cortos cinematográficos, un personaje de IA coherente y cameos con tu propio rostro.' },
+      { q: '¿Viral Factory es gratis?', a: 'La app es gratuita para descargar, pero los usuarios nuevos empiezan sin créditos. Generar contenido consume créditos, que vienen de una suscripción (semanal, mensual o anual) o de paquetes de créditos que se compran por separado. El coste exacto se muestra en la app antes de generar.' },
       { q: '¿Necesito mostrar mi rostro?', a: 'No — la mayoría de estudios (anuncios en vídeo, publicaciones deslizables, cortos cinematográficos) no necesitan ningún rostro. Si quieres aparecer, Cameo y el personaje de IA parten de una sola foto de referencia que tú eliges.' },
       { q: '¿Puedo rehacer de verdad un reel que vi en otro sitio?', a: 'Sí — pega un enlace o sube una grabación de pantalla, y Viral Factory reconstruye la estructura, el ritmo y el gancho con tu propio producto o mensaje en lugar del original.' },
-      { q: '¿Puedo publicar directamente en TikTok, Instagram y YouTube?', a: 'Sí — conecta una cuenta para programar y publicar automáticamente donde la plataforma lo permita, o usa el flujo asistido integrado: la app prepara el texto y el archivo y lo entrega a la app de la plataforma cuando no hay una API directa disponible.' },
+      { q: '¿Puedo publicar directamente en TikTok, Instagram y YouTube?', a: 'La app guarda tu vídeo o carrusel terminado en el teléfono y te guía para publicarlo tú mismo en TikTok, Instagram o YouTube: prepara el texto y el archivo y los entrega a la app de la plataforma.' },
       { q: '¿Qué idiomas admite la app?', a: 'Inglés, alemán, francés, español, italiano, portugués, turco, japonés, coreano, árabe e hindi.' },
     ],
     footer: {
@@ -316,7 +316,7 @@ export const ui: Record<Locale, Dict> = {
       heroTitleAccent: 'da una sola idea.',
       heroSub:
         'Viral Factory trasforma un prompt, una foto o un reel che ti è piaciuto in video brevi e caroselli pronti da pubblicare su TikTok, Instagram e YouTube — senza fotocamera, senza troupe, senza software di montaggio.',
-      trust: 'iOS · 11 lingue · pubblica direttamente su TikTok, Instagram e YouTube',
+      trust: 'iOS e Android · 11 lingue · esporta pronto da pubblicare su TikTok, Instagram e YouTube',
       featuresH: 'Otto modi per iniziare',
       featuresSub: 'Ogni studio segue lo stesso flusso semplice: descrivi, controlla, pubblica.',
       features: [
@@ -334,24 +334,24 @@ export const ui: Record<Locale, Dict> = {
       workflow: [
         { name: '10 hook nuovi al giorno', description: 'Ogni mattina dieci nuovi hook e dieci formati nell’app — tocca uno per avviare un progetto già mezzo scritto.' },
         { name: 'Revisione prima del render', description: 'Approva, modifica o rigenera l’immagine di ogni scena prima che diventi un video, senza sorprese nel risultato finale.' },
-        { name: 'Pubblica ovunque', description: 'Pianifica un post finito su TikTok, Instagram e YouTube, oppure usa l’assistente a un tocco quando una piattaforma non permette la pubblicazione diretta.' },
+        { name: 'Pubblica ovunque', description: 'Salva un post finito sul telefono e pubblicalo tu stesso su TikTok, Instagram o YouTube con un passaggio guidato.' },
       ],
       howTitle: 'Dall’idea all’esportazione in tre passaggi',
       howSub: 'Lo stesso flusso dietro ogni studio.',
       steps: [
         'Descrivi cosa vuoi creare, oppure tocca uno degli hook di oggi.',
         'Controlla lo storyboard e le scene generate — modifica o rigenera qualsiasi cosa prima che diventi un video.',
-        'Esporta un file pronto da pubblicare, oppure pianificalo direttamente su TikTok, Instagram o YouTube.',
+        'Esporta un file pronto da pubblicare e pubblicalo su TikTok, Instagram o YouTube.',
       ],
       finalH: 'Finisci il post di oggi nei prossimi cinque minuti.',
-      finalSub: 'Download gratuito. Generare contenuti consuma crediti — abbonati per un pacchetto mensile o acquista crediti quando ti servono.',
+      finalSub: 'Download gratuito. Generare contenuti consuma crediti — abbonati (settimanale, mensile o annuale) o acquista pacchetti di crediti.',
     },
     faqHome: [
-      { q: 'Cos’è Viral Factory?', a: 'Viral Factory è un’app iOS che trasforma un prompt, una foto o un link a un reel in contenuti brevi pronti da pubblicare — reel senza volto, ads in stile UGC, caroselli, cortometraggi cinematici, un personaggio IA coerente e cameo con un volto reale.' },
-      { q: 'Viral Factory è gratis?', a: 'L’app è gratuita da scaricare. Generare contenuti consuma crediti: gli abbonamenti includono una dotazione mensile, e si possono acquistare anche pacchetti di crediti separati. Il costo esatto è mostrato nell’app prima di ogni generazione.' },
+      { q: 'Cos’è Viral Factory?', a: 'Viral Factory è un’app iOS e Android che trasforma un prompt, una foto o un link a un reel in contenuti brevi pronti da pubblicare — reel senza volto, ads in stile UGC, caroselli, cortometraggi cinematici, un personaggio IA coerente e cameo con un volto reale.' },
+      { q: 'Viral Factory è gratis?', a: 'L’app è gratuita da scaricare, ma i nuovi utenti iniziano senza crediti. Generare contenuti consuma crediti, che arrivano da un abbonamento (settimanale, mensile o annuale) o da pacchetti di crediti acquistati separatamente. Il costo esatto è mostrato nell’app prima di ogni generazione.' },
       { q: 'Devo mostrare il mio volto?', a: 'No — la maggior parte degli studi (video ad, post a scorrimento, cortometraggi) non richiede alcun volto. Per comparire, Cameo e il personaggio IA partono da una singola foto di riferimento scelta da te.' },
       { q: 'Posso davvero rifare un reel visto altrove?', a: 'Sì — incolla un link o carica una registrazione dello schermo, e Viral Factory ricostruisce struttura, ritmo e hook con il tuo prodotto o messaggio al posto dell’originale.' },
-      { q: 'Posso pubblicare direttamente su TikTok, Instagram e YouTube?', a: 'Sì — collega un account per pianificare e pubblicare automaticamente dove la piattaforma lo consente, oppure usa il flusso assistito integrato: l’app prepara didascalia e file e li passa all’app della piattaforma quando non è disponibile un’API diretta.' },
+      { q: 'Posso pubblicare direttamente su TikTok, Instagram e YouTube?', a: 'L’app salva il video o il carosello finito sul telefono e ti guida a pubblicarlo tu stesso su TikTok, Instagram o YouTube: prepara didascalia e file e li passa all’app della piattaforma.' },
       { q: 'Quali lingue supporta l’app?', a: 'Inglese, tedesco, francese, spagnolo, italiano, portoghese, turco, giapponese, coreano, arabo e hindi.' },
     ],
     footer: {
@@ -379,7 +379,7 @@ export const ui: Record<Locale, Dict> = {
       heroTitleAccent: 'a partir de uma ideia.',
       heroSub:
         'O Viral Factory transforma um prompt, uma foto ou um reel que você curtiu em vídeo curto e carrosséis prontos para publicar no TikTok, Instagram e YouTube — sem câmera, sem equipe, sem software de edição.',
-      trust: 'iOS · 11 idiomas · publique direto no TikTok, Instagram e YouTube',
+      trust: 'iOS e Android · 11 idiomas · exporte pronto para publicar no TikTok, Instagram e YouTube',
       featuresH: 'Oito formas de começar',
       featuresSub: 'Todo estúdio segue o mesmo fluxo simples: descrever, revisar, publicar.',
       features: [
@@ -397,24 +397,24 @@ export const ui: Record<Locale, Dict> = {
       workflow: [
         { name: '10 ganchos novos por dia', description: 'Toda manhã, dez ganchos e dez formatos novos no app — toque em um para começar um projeto já meio pronto.' },
         { name: 'Revisão antes de renderizar', description: 'Aprove, edite ou regenere a imagem de cada cena antes de virar vídeo, sem surpresas no resultado final.' },
-        { name: 'Publique em todo lugar', description: 'Agende uma publicação pronta no TikTok, Instagram e YouTube, ou use o assistente de um toque quando a plataforma não permitir publicação direta.' },
+        { name: 'Publique em todo lugar', description: 'Salve uma publicação pronta no telefone e publique você mesmo no TikTok, Instagram ou YouTube com uma transferência guiada.' },
       ],
       howTitle: 'Da ideia à exportação em três passos',
       howSub: 'O mesmo fluxo por trás de cada estúdio.',
       steps: [
         'Descreva o que você quer criar, ou toque em um dos ganchos de hoje.',
         'Revise o storyboard e as cenas geradas — edite ou regenere qualquer coisa antes de virar vídeo.',
-        'Exporte um arquivo pronto para publicar, ou agende direto no TikTok, Instagram ou YouTube.',
+        'Exporte um arquivo pronto para publicar e publique no TikTok, Instagram ou YouTube.',
       ],
       finalH: 'Termine o post de hoje nos próximos cinco minutos.',
-      finalSub: 'Download gratuito. Gerar conteúdo consome créditos — assine para um pacote mensal ou compre créditos quando precisar.',
+      finalSub: 'Download gratuito. Gerar conteúdo consome créditos — assine (semanal, mensal ou anual) ou compre pacotes de créditos.',
     },
     faqHome: [
-      { q: 'O que é o Viral Factory?', a: 'O Viral Factory é um app de iOS que transforma um prompt, uma foto ou um link de reel em conteúdo curto pronto para publicar — reels sem rosto, anúncios estilo UGC, carrosséis, curtas cinematográficos, um personagem de IA consistente e cameos com o seu próprio rosto.' },
-      { q: 'O Viral Factory é gratuito?', a: 'O app é gratuito para baixar. Gerar conteúdo consome créditos: as assinaturas incluem um pacote mensal, e também é possível comprar pacotes de créditos separadamente. O custo exato aparece no app antes de cada geração.' },
+      { q: 'O que é o Viral Factory?', a: 'O Viral Factory é um app de iOS e Android que transforma um prompt, uma foto ou um link de reel em conteúdo curto pronto para publicar — reels sem rosto, anúncios estilo UGC, carrosséis, curtas cinematográficos, um personagem de IA consistente e cameos com o seu próprio rosto.' },
+      { q: 'O Viral Factory é gratuito?', a: 'O app é gratuito para baixar, mas novos usuários começam sem créditos. Gerar conteúdo consome créditos, que vêm de uma assinatura (semanal, mensal ou anual) ou de pacotes de créditos comprados separadamente. O custo exato aparece no app antes de cada geração.' },
       { q: 'Preciso mostrar meu rosto?', a: 'Não — a maioria dos estúdios (anúncios em vídeo, posts em carrossel, curtas cinematográficos) não precisa de nenhum rosto. Para aparecer, o Cameo e o personagem de IA partem de uma única foto de referência escolhida por você.' },
       { q: 'Posso mesmo refazer um reel que vi em outro lugar?', a: 'Sim — cole um link ou envie uma gravação de tela, e o Viral Factory reconstrói a estrutura, o ritmo e o gancho com o seu próprio produto ou mensagem no lugar do original.' },
-      { q: 'Posso publicar direto no TikTok, Instagram e YouTube?', a: 'Sim — conecte uma conta para agendar e publicar automaticamente onde a plataforma permitir, ou use o fluxo assistido integrado: o app prepara a legenda e a mídia e entrega ao app da plataforma quando não há uma API direta disponível.' },
+      { q: 'Posso publicar direto no TikTok, Instagram e YouTube?', a: 'O app salva seu vídeo ou carrossel pronto no telefone e guia você para publicá-lo por conta própria no TikTok, Instagram ou YouTube: prepara a legenda e a mídia e entrega ao app da plataforma.' },
       { q: 'Quais idiomas o app suporta?', a: 'Inglês, alemão, francês, espanhol, italiano, português, turco, japonês, coreano, árabe e hindi.' },
     ],
     footer: {
@@ -442,7 +442,7 @@ export const ui: Record<Locale, Dict> = {
       heroTitleAccent: 'tek bir fikirden.',
       heroSub:
         'Viral Factory; bir prompt, bir fotoğraf ya da beğendiğin bir reel’i TikTok, Instagram ve YouTube için yayına hazır kısa video ve karusellere dönüştürür — kamera yok, ekip yok, kurgu programı yok.',
-      trust: 'iOS · 11 dil · doğrudan TikTok, Instagram ve YouTube’a paylaşım',
+      trust: 'iOS ve Android · 11 dil · TikTok, Instagram ve YouTube için yayına hazır dışa aktarım',
       featuresH: 'Başlamanın sekiz yolu',
       featuresSub: 'Her stüdyo aynı basit akışı izler: anlat, incele, paylaş.',
       features: [
@@ -460,24 +460,24 @@ export const ui: Record<Locale, Dict> = {
       workflow: [
         { name: 'Günde 10 taze hook', description: 'Her sabah uygulamada on yeni hook ve on format seni bekler — birine dokun, yarısı yazılmış bir proje hemen başlasın.' },
         { name: 'Render’dan önce incele', description: 'Her sahnenin görseli videoya dönüşmeden önce onayla, düzenle ya da yeniden üret — son üründe sürpriz kalmasın.' },
-        { name: 'Her yere paylaş', description: 'Bitmiş bir gönderiyi TikTok, Instagram ve YouTube için planla, ya da bir platform doğrudan paylaşıma izin vermediğinde tek dokunuşluk yardımcı akışı kullan.' },
+        { name: 'Her yere paylaş', description: 'Bitmiş bir gönderiyi telefonuna kaydet ve rehberli aktarımla TikTok, Instagram veya YouTube’da kendin paylaş.' },
       ],
       howTitle: 'Fikirden dışa aktarmaya üç adımda',
       howSub: 'Her stüdyonun arkasındaki aynı akış.',
       steps: [
         'Ne yapmak istediğini anlat, ya da bugünün hazır hook’larından birine dokun.',
         'Storyboard’ı ve üretilen sahneleri incele — videoya dönüşmeden önce dilediğini düzenle ya da yeniden üret.',
-        'Yayına hazır bir dosya olarak dışa aktar, ya da doğrudan TikTok, Instagram veya YouTube için planla.',
+        'Yayına hazır bir dosya olarak dışa aktar ve TikTok, Instagram veya YouTube’da paylaş.',
       ],
       finalH: 'Bugünün gönderisini önümüzdeki beş dakikada bitir.',
-      finalSub: 'İndirmesi ücretsiz. İçerik üretmek kredi harcar — aylık kontenjan için abone ol ya da ihtiyacın oldukça kredi satın al.',
+      finalSub: 'İndirmesi ücretsiz. İçerik üretmek kredi harcar — abone ol (haftalık, aylık veya yıllık) ya da kredi paketi satın al.',
     },
     faqHome: [
-      { q: 'Viral Factory nedir?', a: 'Viral Factory; bir prompt, bir fotoğraf ya da bir reel bağlantısını yayına hazır kısa içeriğe dönüştüren bir iOS uygulamasıdır — yüzsüz reels, UGC tarzı reklamlar, kaydırmalı gönderiler, sinematik kısa filmler, tutarlı bir yapay zeka karakteri ve gerçek bir yüzle cameo görünümleri.' },
-      { q: 'Viral Factory ücretsiz mi?', a: 'Uygulamayı indirmek ücretsizdir. İçerik üretmek kredi harcar: abonelikler aylık bir kontenjan içerir, ayrıca ayrıca kredi paketleri de satın alınabilir. Tam maliyet, her üretimden önce uygulamada gösterilir.' },
+      { q: 'Viral Factory nedir?', a: 'Viral Factory; bir prompt, bir fotoğraf ya da bir reel bağlantısını yayına hazır kısa içeriğe dönüştüren bir iOS ve Android uygulamasıdır — yüzsüz reels, UGC tarzı reklamlar, kaydırmalı gönderiler, sinematik kısa filmler, tutarlı bir yapay zeka karakteri ve gerçek bir yüzle cameo görünümleri.' },
+      { q: 'Viral Factory ücretsiz mi?', a: 'Uygulamayı indirmek ücretsizdir, ancak yeni kullanıcılar kredisiz başlar. İçerik üretmek kredi harcar; krediler bir abonelikten (haftalık, aylık veya yıllık) ya da ayrıca satın alınan kredi paketlerinden gelir. Tam maliyet, her üretimden önce uygulamada gösterilir.' },
       { q: 'Yüzümü göstermem gerekiyor mu?', a: 'Hayır — stüdyoların çoğu (video reklamlar, kaydırmalı gönderiler, sinematik kısa filmler) hiç yüz gerektirmez. Görünmek istersen Cameo ve yapay zeka karakteri, senin seçtiğin tek bir referans fotoğraftan başlar.' },
       { q: 'Başka bir yerde gördüğüm bir reel’i gerçekten yeniden yapabilir miyim?', a: 'Evet — bir bağlantı yapıştır ya da bir ekran kaydı yükle; Viral Factory yapıyı, temposu ve hook’u, orijinalin yerine senin ürününle ya da mesajınla yeniden kurar.' },
-      { q: 'TikTok, Instagram ve YouTube’a doğrudan paylaşım yapabilir miyim?', a: 'Evet — platformun izin verdiği yerlerde otomatik planlamak ve paylaşmak için bir hesap bağla, ya da yerleşik yardımcı akışı kullan: doğrudan bir API bulunmadığında uygulama açıklamayı ve medyayı hazırlar ve platformun kendi uygulamasına devreder.' },
+      { q: 'TikTok, Instagram ve YouTube’a doğrudan paylaşım yapabilir miyim?', a: 'Uygulama bitmiş videoyu veya karuseli telefonuna kaydeder ve TikTok, Instagram veya YouTube’da kendin paylaşman için seni yönlendirir: açıklamayı ve medyayı hazırlar, platformun kendi uygulamasına devreder.' },
       { q: 'Uygulama hangi dilleri destekliyor?', a: 'İngilizce, Almanca, Fransızca, İspanyolca, İtalyanca, Portekizce, Türkçe, Japonca, Korece, Arapça ve Hintçe.' },
     ],
     footer: {
@@ -505,7 +505,7 @@ export const ui: Record<Locale, Dict> = {
       heroTitleAccent: 'すべて一つのアイデアから。',
       heroSub:
         'Viral Factoryは、プロンプト、写真、気に入ったリールを、TikTok・Instagram・YouTube向けの公開準備が整ったショート動画やカルーセルに変換します — カメラも撮影チームも編集ソフトも不要です。',
-      trust: 'iOS ・ 11言語対応 ・ TikTok・Instagram・YouTubeへ直接投稿',
+      trust: 'iOS・Android ・ 11言語対応 ・ TikTok・Instagram・YouTube向けに書き出し',
       featuresH: '8つの始め方',
       featuresSub: 'どのスタジオも流れは同じ — 説明する、確認する、投稿する。',
       features: [
@@ -523,24 +523,24 @@ export const ui: Record<Locale, Dict> = {
       workflow: [
         { name: '毎日10個の新しいフック', description: '毎朝、新しいフックとフォーマットが10個ずつアプリに届きます。タップするだけで、すでに半分できあがったプロジェクトが始まります。' },
         { name: 'レンダリング前に確認', description: '動画になる前に、各シーンの画像を承認・編集・再生成できるので、最終仕上がりに驚くことがありません。' },
-        { name: 'どこにでも投稿', description: '完成した投稿をTikTok・Instagram・YouTubeに予約するか、直接投稿に対応していないプラットフォームではワンタップの投稿アシストを使えます。' },
+        { name: 'どこにでも投稿', description: '完成した投稿をスマートフォンに保存し、ガイド付きの引き継ぎでTikTok・Instagram・YouTubeにご自身で投稿できます。' },
       ],
       howTitle: 'アイデアから書き出しまで3ステップ',
       howSub: 'どのスタジオも背後の流れは同じです。',
       steps: [
         '作りたいものを説明するか、今日のフックの一つをタップします。',
         'ストーリーボードと生成されたシーンを確認 — 動画になる前に自由に編集・再生成できます。',
-        '公開準備が整ったファイルとして書き出すか、TikTok・Instagram・YouTubeに直接予約します。',
+        '公開準備が整ったファイルとして書き出し、TikTok・Instagram・YouTubeに投稿します。',
       ],
       finalH: '今日の投稿を、次の5分で完成させましょう。',
-      finalSub: 'ダウンロードは無料。生成にはクレジットを使用します — 月額プランで毎月分を受け取るか、必要な分だけクレジットを購入できます。',
+      finalSub: 'ダウンロードは無料。生成にはクレジットを使用します — サブスクリプション（週・月・年）に加入するか、クレジットパックを購入できます。',
     },
     faqHome: [
-      { q: 'Viral Factoryとは何ですか？', a: 'Viral Factoryは、プロンプト・写真・リールのリンクを公開準備が整ったショートコンテンツに変換するiOSアプリです。顔出し不要のリール、UGC風広告、スワイプ投稿、シネマティックショート、一貫したAIキャラクター、実際の顔を使ったカメオ出演に対応しています。' },
-      { q: 'Viral Factoryは無料ですか？', a: 'アプリのダウンロードは無料です。コンテンツの生成にはクレジットを使用します。サブスクリプションには毎月のクレジット付与が含まれ、別途クレジットパックの購入も可能です。正確なコストは生成前にアプリ内で表示されます。' },
+      { q: 'Viral Factoryとは何ですか？', a: 'Viral Factoryは、プロンプト・写真・リールのリンクを公開準備が整ったショートコンテンツに変換するiOS・Androidアプリです。顔出し不要のリール、UGC風広告、スワイプ投稿、シネマティックショート、一貫したAIキャラクター、実際の顔を使ったカメオ出演に対応しています。' },
+      { q: 'Viral Factoryは無料ですか？', a: 'アプリのダウンロードは無料ですが、新規ユーザーのクレジットは0から始まります。コンテンツの生成にはクレジットを使用し、クレジットはサブスクリプション（週・月・年）または別途購入するクレジットパックで入手します。正確なコストは生成前にアプリ内で表示されます。' },
       { q: '自分の顔を出す必要がありますか？', a: 'いいえ。ほとんどのスタジオ（動画広告、スワイプ投稿、シネマティックショート）は顔を必要としません。出演したい場合は、カメオやAIキャラクターが、自分で選んだ1枚の参照写真から始められます。' },
       { q: '他で見たリールを本当に作り直せますか？', a: 'はい。リンクを貼り付けるか画面収録をアップロードすると、Viral Factoryが構成・テンポ・フックを、オリジナルの代わりに自分の商品やメッセージで再構成します。' },
-      { q: 'TikTok・Instagram・YouTubeに直接投稿できますか？', a: 'はい。アカウントを連携すれば、プラットフォームが許可する範囲で自動的に予約・投稿できます。直接投稿用のAPIがない場合は、アプリがキャプションとメディアを準備し、各プラットフォームのアプリに引き継ぐアシスト機能を使えます。' },
+      { q: 'TikTok・Instagram・YouTubeに直接投稿できますか？', a: 'アプリは完成した動画やカルーセルをスマートフォンに保存し、TikTok・Instagram・YouTubeへご自身で投稿する手順を案内します。キャプションとメディアを準備し、各プラットフォームのアプリに引き継ぎます。' },
       { q: 'アプリはどの言語に対応していますか？', a: '英語、ドイツ語、フランス語、スペイン語、イタリア語、ポルトガル語、トルコ語、日本語、韓国語、アラビア語、ヒンディー語に対応しています。' },
     ],
     footer: {
@@ -568,7 +568,7 @@ export const ui: Record<Locale, Dict> = {
       heroTitleAccent: '아이디어 하나로 시작합니다.',
       heroSub:
         'Viral Factory는 프롬프트, 사진, 마음에 든 릴 하나를 TikTok·Instagram·YouTube에 바로 올릴 수 있는 숏폼 영상과 캐러셀로 바꿔줍니다 — 카메라도, 촬영팀도, 편집 프로그램도 필요 없습니다.',
-      trust: 'iOS · 11개 언어 지원 · TikTok·Instagram·YouTube에 바로 게시',
+      trust: 'iOS·Android · 11개 언어 지원 · TikTok·Instagram·YouTube용으로 내보내기',
       featuresH: '시작하는 8가지 방법',
       featuresSub: '모든 스튜디오는 같은 흐름을 따릅니다 — 설명하고, 검토하고, 게시한다.',
       features: [
@@ -586,24 +586,24 @@ export const ui: Record<Locale, Dict> = {
       workflow: [
         { name: '매일 새로운 후크 10개', description: '매일 아침 새로운 후크 10개와 포맷 10개가 앱에 도착합니다 — 하나를 탭하면 이미 절반쯤 완성된 프로젝트가 시작됩니다.' },
         { name: '렌더링 전에 검토', description: '영상이 되기 전에 각 장면의 이미지를 승인·수정·재생성할 수 있어, 최종 결과물에 놀랄 일이 없습니다.' },
-        { name: '어디에나 게시', description: '완성된 게시물을 TikTok·Instagram·YouTube에 예약하거나, 플랫폼이 직접 게시를 지원하지 않을 때는 원탭 게시 지원 기능을 사용하세요.' },
+        { name: '어디에나 게시', description: '완성된 게시물을 휴대폰에 저장하고, 안내에 따라 TikTok·Instagram·YouTube에 직접 게시하세요.' },
       ],
       howTitle: '아이디어에서 내보내기까지 세 단계',
       howSub: '모든 스튜디오 뒤에 있는 동일한 흐름입니다.',
       steps: [
         '만들고 싶은 것을 설명하거나, 오늘의 후크 중 하나를 탭하세요.',
         '스토리보드와 생성된 장면을 검토 — 영상이 되기 전에 무엇이든 수정하거나 다시 생성할 수 있습니다.',
-        '바로 게시 가능한 파일로 내보내거나, TikTok·Instagram·YouTube에 직접 예약하세요.',
+        '바로 게시 가능한 파일로 내보낸 뒤 TikTok·Instagram·YouTube에 게시하세요.',
       ],
       finalH: '오늘의 게시물을 앞으로 5분 안에 완성하세요.',
-      finalSub: '다운로드는 무료입니다. 콘텐츠 생성에는 크레딧이 사용됩니다 — 매달 제공되는 구독 플랜을 이용하거나 필요할 때 크레딧을 구매하세요.',
+      finalSub: '다운로드는 무료입니다. 콘텐츠 생성에는 크레딧이 사용됩니다 — 구독(주간·월간·연간)하거나 크레딧 팩을 구매하세요.',
     },
     faqHome: [
-      { q: 'Viral Factory는 무엇인가요?', a: 'Viral Factory는 프롬프트, 사진, 릴 링크를 바로 게시 가능한 숏폼 콘텐츠로 바꿔주는 iOS 앱입니다 — 얼굴 없는 릴, UGC 스타일 광고, 스와이프 캐러셀, 시네마틱 숏, 일관된 AI 캐릭터, 실제 얼굴을 사용한 카메오까지 지원합니다.' },
-      { q: 'Viral Factory는 무료인가요?', a: '앱 다운로드는 무료입니다. 콘텐츠 생성에는 크레딧이 사용됩니다: 구독에는 매달 제공되는 크레딧이 포함되며, 크레딧 팩을 별도로 구매할 수도 있습니다. 정확한 비용은 생성 전에 앱에서 표시됩니다.' },
+      { q: 'Viral Factory는 무엇인가요?', a: 'Viral Factory는 프롬프트, 사진, 릴 링크를 바로 게시 가능한 숏폼 콘텐츠로 바꿔주는 iOS·Android 앱입니다 — 얼굴 없는 릴, UGC 스타일 광고, 스와이프 캐러셀, 시네마틱 숏, 일관된 AI 캐릭터, 실제 얼굴을 사용한 카메오까지 지원합니다.' },
+      { q: 'Viral Factory는 무료인가요?', a: '앱 다운로드는 무료이지만 신규 사용자는 크레딧 없이 시작합니다. 콘텐츠 생성에는 크레딧이 사용되며, 크레딧은 구독(주간·월간·연간) 또는 별도로 구매하는 크레딧 팩으로 얻습니다. 정확한 비용은 생성 전에 앱에서 표시됩니다.' },
       { q: '얼굴을 꼭 보여야 하나요?', a: '아니요 — 대부분의 스튜디오(영상 광고, 스와이프 게시물, 시네마틱 숏)는 얼굴이 전혀 필요 없습니다. 등장하고 싶다면 카메오와 AI 캐릭터가 직접 고른 참조 사진 한 장으로 시작합니다.' },
       { q: '다른 곳에서 본 릴을 정말로 다시 만들 수 있나요?', a: '네 — 링크를 붙여넣거나 화면 녹화를 업로드하면, Viral Factory가 원본 대신 내 제품이나 메시지로 구조·템포·후크를 재구성합니다.' },
-      { q: 'TikTok·Instagram·YouTube에 바로 게시할 수 있나요?', a: '네 — 계정을 연결하면 플랫폼이 허용하는 범위에서 자동으로 예약·게시됩니다. 직접 연동 API가 없는 경우에는 앱이 캡션과 미디어를 준비해 해당 플랫폼 앱으로 넘겨주는 지원 기능을 사용할 수 있습니다.' },
+      { q: 'TikTok·Instagram·YouTube에 바로 게시할 수 있나요?', a: '앱은 완성된 영상이나 캐러셀을 휴대폰에 저장하고, TikTok·Instagram·YouTube에 직접 게시하도록 안내합니다. 캡션과 미디어를 준비해 해당 플랫폼 앱으로 넘겨줍니다.' },
       { q: '앱은 어떤 언어를 지원하나요?', a: '영어, 독일어, 프랑스어, 스페인어, 이탈리아어, 포르투갈어, 터키어, 일본어, 한국어, 아랍어, 힌디어를 지원합니다.' },
     ],
     footer: {
@@ -631,7 +631,7 @@ export const ui: Record<Locale, Dict> = {
       heroTitleAccent: 'كل ذلك من فكرة واحدة.',
       heroSub:
         'يحوّل Viral Factory فكرة أو صورة أو ريلز أعجبك إلى فيديو قصير وكاروسيل جاهز للنشر على TikTok وInstagram وYouTube — بلا كاميرا، بلا فريق تصوير، وبلا برنامج مونتاج.',
-      trust: 'iOS · 11 لغة · نشر مباشر على TikTok وInstagram وYouTube',
+      trust: 'iOS وAndroid · 11 لغة · تصدير جاهز للنشر على TikTok وInstagram وYouTube',
       featuresH: 'ثماني طرق للبدء',
       featuresSub: 'كل استوديو يتبع نفس الخطوات البسيطة: صِف الفكرة، راجعها، انشرها.',
       features: [
@@ -649,24 +649,24 @@ export const ui: Record<Locale, Dict> = {
       workflow: [
         { name: '10 أفكار افتتاحية جديدة يوميًا', description: 'كل صباح، عشرة أفكار افتتاحية وعشرة قوالب جديدة في التطبيق — اضغط على واحدة لتبدأ مشروعًا مكتوبًا نصفه بالفعل.' },
         { name: 'مراجعة قبل التصيير', description: 'وافق على صورة كل مشهد أو عدّلها أو أعد توليدها قبل أن تتحول إلى فيديو، دون أي مفاجآت في النتيجة النهائية.' },
-        { name: 'انشر في كل مكان', description: 'جدول منشورًا جاهزًا على TikTok وInstagram وYouTube، أو استخدم المساعد الفوري عندما لا تسمح المنصة بالنشر المباشر.' },
+        { name: 'انشر في كل مكان', description: 'احفظ منشورًا جاهزًا على هاتفك وانشره بنفسك على TikTok أو Instagram أو YouTube عبر تسليم موجَّه.' },
       ],
       howTitle: 'من الفكرة إلى التصدير في ثلاث خطوات',
       howSub: 'نفس الأسلوب خلف كل استوديو.',
       steps: [
         'صِف ما تريد صنعه، أو اضغط على إحدى أفكار اليوم الافتتاحية الجاهزة.',
         'راجع اللوحة القصصية والمشاهد المولّدة — عدّل أو أعد توليد أي شيء قبل أن يتحول إلى فيديو.',
-        'صدّر ملفًا جاهزًا للنشر، أو جدوله مباشرة على TikTok أو Instagram أو YouTube.',
+        'صدّر ملفًا جاهزًا للنشر وانشره على TikTok أو Instagram أو YouTube.',
       ],
       finalH: 'أنجز منشور اليوم خلال الدقائق الخمس القادمة.',
-      finalSub: 'التحميل مجاني. توليد المحتوى يستهلك أرصدة — اشترك للحصول على رصيد شهري أو اشترِ أرصدة عند الحاجة.',
+      finalSub: 'التحميل مجاني. توليد المحتوى يستهلك أرصدة — اشترك (أسبوعيًا أو شهريًا أو سنويًا) أو اشترِ حزم أرصدة.',
     },
     faqHome: [
-      { q: 'ما هو Viral Factory؟', a: 'Viral Factory تطبيق لنظام iOS يحوّل فكرة أو صورة أو رابط ريلز إلى محتوى قصير جاهز للنشر — ريلز بلا وجه، إعلانات بأسلوب UGC، منشورات كاروسيل، مشاهد سينمائية قصيرة، شخصية ذكاء اصطناعي ثابتة، وظهور شخصي بوجه حقيقي.' },
-      { q: 'هل Viral Factory مجاني؟', a: 'تحميل التطبيق مجاني. توليد المحتوى يستهلك أرصدة: تتضمن الاشتراكات رصيدًا شهريًا، ويمكن أيضًا شراء حزم أرصدة بشكل منفصل. تظهر التكلفة الدقيقة داخل التطبيق قبل كل عملية توليد.' },
+      { q: 'ما هو Viral Factory؟', a: 'Viral Factory تطبيق لنظامي iOS وAndroid يحوّل فكرة أو صورة أو رابط ريلز إلى محتوى قصير جاهز للنشر — ريلز بلا وجه، إعلانات بأسلوب UGC، منشورات كاروسيل، مشاهد سينمائية قصيرة، شخصية ذكاء اصطناعي ثابتة، وظهور شخصي بوجه حقيقي.' },
+      { q: 'هل Viral Factory مجاني؟', a: 'تحميل التطبيق مجاني، لكن المستخدمين الجدد يبدؤون دون أرصدة. توليد المحتوى يستهلك أرصدة تأتي من اشتراك (أسبوعي أو شهري أو سنوي) أو من حزم أرصدة تُشترى بشكل منفصل. تظهر التكلفة الدقيقة داخل التطبيق قبل كل عملية توليد.' },
       { q: 'هل يجب أن أظهر بوجهي؟', a: 'لا — معظم الاستوديوهات (إعلانات الفيديو، منشورات الكاروسيل، المشاهد السينمائية) لا تحتاج إلى أي وجه إطلاقًا. إذا أردت الظهور، فإن الظهور الشخصي وشخصية الذكاء الاصطناعي يبدآن من صورة مرجعية واحدة تختارها بنفسك.' },
       { q: 'هل يمكنني فعلاً إعادة صناعة ريلز رأيته في مكان آخر؟', a: 'نعم — الصق رابطًا أو ارفع تسجيل شاشة، وسيعيد Viral Factory بناء البنية والإيقاع وفكرة الجذب باستخدام منتجك أو رسالتك بدلاً من الأصل.' },
-      { q: 'هل يمكنني النشر مباشرة على TikTok وInstagram وYouTube؟', a: 'نعم — اربط حسابًا للجدولة والنشر التلقائي حيث تسمح المنصة بذلك، أو استخدم المسار المساعد المدمج: يجهّز التطبيق النص المصاحب والوسائط ثم يسلّمها إلى تطبيق المنصة نفسها عندما لا تتوفر واجهة برمجية مباشرة.' },
+      { q: 'هل يمكنني النشر مباشرة على TikTok وInstagram وYouTube؟', a: 'يحفظ التطبيق الفيديو أو الكاروسيل الجاهز على هاتفك ويرشدك لنشره بنفسك على TikTok وInstagram وYouTube: يجهّز النص المصاحب والوسائط ثم يسلّمها إلى تطبيق المنصة.' },
       { q: 'ما اللغات التي يدعمها التطبيق؟', a: 'الإنجليزية، الألمانية، الفرنسية، الإسبانية، الإيطالية، البرتغالية، التركية، اليابانية، الكورية، العربية، والهندية.' },
     ],
     footer: {
@@ -694,7 +694,7 @@ export const ui: Record<Locale, Dict> = {
       heroTitleAccent: 'सिर्फ़ एक आइडिया से।',
       heroSub:
         'Viral Factory एक प्रॉम्प्ट, एक फ़ोटो, या आपको पसंद आई किसी रील को TikTok, Instagram और YouTube के लिए पब्लिश करने लायक शॉर्ट वीडियो और कैरोसेल में बदल देता है — न कैमरा चाहिए, न टीम, न एडिटिंग सॉफ़्टवेयर।',
-      trust: 'iOS · 11 भाषाएँ · TikTok, Instagram और YouTube पर सीधे पोस्ट करें',
+      trust: 'iOS और Android · 11 भाषाएँ · TikTok, Instagram और YouTube के लिए पोस्ट-रेडी एक्सपोर्ट',
       featuresH: 'शुरू करने के आठ तरीके',
       featuresSub: 'हर स्टूडियो एक जैसा आसान तरीका अपनाता है: बताएं, जाँचें, पोस्ट करें।',
       features: [
@@ -712,24 +712,24 @@ export const ui: Record<Locale, Dict> = {
       workflow: [
         { name: 'रोज़ 10 नए हुक', description: 'हर सुबह ऐप में दस नए हुक और दस फ़ॉर्मैट मिलते हैं — किसी एक पर टैप करें और पहले से आधा लिखा हुआ प्रोजेक्ट शुरू हो जाता है।' },
         { name: 'रेंडर होने से पहले रिव्यू', description: 'वीडियो बनने से पहले हर सीन की इमेज को अप्रूव, एडिट या दोबारा जनरेट करें, ताकि फ़ाइनल नतीजे में कोई हैरानी न हो।' },
-        { name: 'हर जगह पोस्ट करें', description: 'तैयार पोस्ट को TikTok, Instagram और YouTube पर शेड्यूल करें, या जब कोई प्लेटफ़ॉर्म सीधे पब्लिश करने की अनुमति न दे तो टैप-टू-पोस्ट असिस्ट का उपयोग करें।' },
+        { name: 'हर जगह पोस्ट करें', description: 'तैयार पोस्ट को फ़ोन में सेव करें और गाइडेड हैंड-ऑफ़ के साथ TikTok, Instagram या YouTube पर खुद पोस्ट करें।' },
       ],
       howTitle: 'आइडिया से एक्सपोर्ट तक, तीन चरणों में',
       howSub: 'हर स्टूडियो के पीछे एक जैसा तरीका।',
       steps: [
         'आप जो बनाना चाहते हैं उसे बताएं, या आज के किसी तैयार हुक पर टैप करें।',
         'स्टोरीबोर्ड और जनरेट किए गए सीन देखें — वीडियो बनने से पहले जो चाहें एडिट या दोबारा जनरेट करें।',
-        'पोस्ट करने लायक फ़ाइल एक्सपोर्ट करें, या सीधे TikTok, Instagram या YouTube पर शेड्यूल करें।',
+        'पोस्ट करने लायक फ़ाइल एक्सपोर्ट करें और TikTok, Instagram या YouTube पर पोस्ट करें।',
       ],
       finalH: 'अगले पाँच मिनट में आज की पोस्ट तैयार करें।',
-      finalSub: 'डाउनलोड मुफ़्त है। कंटेंट जनरेट करने में क्रेडिट खर्च होते हैं — मासिक क्रेडिट के लिए सब्सक्राइब करें या ज़रूरत के हिसाब से क्रेडिट खरीदें।',
+      finalSub: 'डाउनलोड मुफ़्त है। कंटेंट जनरेट करने में क्रेडिट खर्च होते हैं — सब्सक्राइब करें (साप्ताहिक, मासिक या वार्षिक) या क्रेडिट पैक खरीदें।',
     },
     faqHome: [
-      { q: 'Viral Factory क्या है?', a: 'Viral Factory एक iOS ऐप है जो किसी प्रॉम्प्ट, फ़ोटो या रील लिंक को पोस्ट करने लायक शॉर्ट-फ़ॉर्म कंटेंट में बदल देता है — बिना चेहरे वाली रील्स, UGC-स्टाइल विज्ञापन, स्वाइप कैरोसेल, सिनेमैटिक शॉर्ट्स, एक जैसा दिखने वाला AI कैरेक्टर, और असली चेहरे के साथ कैमियो।' },
-      { q: 'क्या Viral Factory मुफ़्त है?', a: 'ऐप डाउनलोड करना मुफ़्त है। कंटेंट जनरेट करने में क्रेडिट खर्च होते हैं: सब्सक्रिप्शन में हर महीने क्रेडिट मिलते हैं, और अलग से क्रेडिट पैक भी खरीदे जा सकते हैं। सही लागत हर जनरेशन से पहले ऐप में दिखाई जाती है।' },
+      { q: 'Viral Factory क्या है?', a: 'Viral Factory एक iOS और Android ऐप है जो किसी प्रॉम्प्ट, फ़ोटो या रील लिंक को पोस्ट करने लायक शॉर्ट-फ़ॉर्म कंटेंट में बदल देता है — बिना चेहरे वाली रील्स, UGC-स्टाइल विज्ञापन, स्वाइप कैरोसेल, सिनेमैटिक शॉर्ट्स, एक जैसा दिखने वाला AI कैरेक्टर, और असली चेहरे के साथ कैमियो।' },
+      { q: 'क्या Viral Factory मुफ़्त है?', a: 'ऐप डाउनलोड करना मुफ़्त है, लेकिन नए उपयोगकर्ता बिना क्रेडिट के शुरू करते हैं। कंटेंट जनरेट करने में क्रेडिट खर्च होते हैं, जो सब्सक्रिप्शन (साप्ताहिक, मासिक या वार्षिक) या अलग से खरीदे गए क्रेडिट पैक से मिलते हैं। सटीक लागत हर जनरेशन से पहले ऐप में दिखाई जाती है।' },
       { q: 'क्या मुझे अपना चेहरा दिखाना ज़रूरी है?', a: 'नहीं — ज़्यादातर स्टूडियो (वीडियो विज्ञापन, स्वाइप पोस्ट, सिनेमैटिक शॉर्ट्स) को बिल्कुल भी चेहरे की ज़रूरत नहीं होती। अगर आप दिखना चाहें, तो कैमियो और AI कैरेक्टर आपकी चुनी हुई एक ही रेफ़रेंस फ़ोटो से शुरू होते हैं।' },
       { q: 'क्या मैं वाकई कहीं और देखी हुई रील को दोबारा बना सकता हूँ?', a: 'हाँ — एक लिंक पेस्ट करें या स्क्रीन रिकॉर्डिंग अपलोड करें, और Viral Factory ओरिजिनल की जगह आपके अपने प्रोडक्ट या मैसेज के साथ स्ट्रक्चर, टेम्पो और हुक दोबारा बनाता है।' },
-      { q: 'क्या मैं TikTok, Instagram और YouTube पर सीधे पोस्ट कर सकता हूँ?', a: 'हाँ — जहाँ प्लेटफ़ॉर्म अनुमति देता है वहाँ अपने-आप शेड्यूल और पब्लिश करने के लिए अकाउंट कनेक्ट करें, या बिल्ट-इन असिस्टेड फ़्लो इस्तेमाल करें: जब सीधा API उपलब्ध न हो, तो ऐप कैप्शन और मीडिया तैयार करके संबंधित प्लेटफ़ॉर्म के ऐप को सौंप देता है।' },
+      { q: 'क्या मैं TikTok, Instagram और YouTube पर सीधे पोस्ट कर सकता हूँ?', a: 'ऐप तैयार वीडियो या कैरोसेल को आपके फ़ोन में सेव करता है और TikTok, Instagram या YouTube पर खुद पोस्ट करने में आपका मार्गदर्शन करता है: यह कैप्शन और मीडिया तैयार करके संबंधित प्लेटफ़ॉर्म के ऐप को सौंप देता है।' },
       { q: 'ऐप किन भाषाओं को सपोर्ट करता है?', a: 'अंग्रेज़ी, जर्मन, फ़्रेंच, स्पेनिश, इतालवी, पुर्तगाली, तुर्की, जापानी, कोरियाई, अरबी और हिन्दी।' },
     ],
     footer: {

@@ -18,7 +18,7 @@ const body = `# ${BRAND.name}
 - Core features: Remake a hit (recreate a reel's structure with your own product), Short video ad, Creator testimonial (UGC-style), Swipe post (carousel), Cinematic short, Swap into your video, AI character (consistent persona across videos), Cameo (put a real photo into a generated scene), daily hooks (10 fresh ideas every morning), save-to-phone export with a guided hand-off for posting to TikTok, Instagram or YouTube yourself
 - Pricing: free to download; generating content consumes credits, available through a weekly, monthly or yearly subscription or one-time credit packs. US App Store prices checked 2026-11-26: Pro Weekly $7.99, Pro Monthly $19.99, Pro Yearly $79.99; credit packs of 13, 30, 75 and 150 credits at $6.99, $14.99, $34.99 and $69.99. There is no free credit allowance. Prices vary by country and can change; see the store listing
 - Languages: English, German, French, Spanish, Italian, Portuguese, Turkish, Japanese, Korean, Arabic, Hindi
-- Developer: ${BRAND.developerName} (individual developer)
+- Developer: ${BRAND.developerName} (App Store seller) · Mirrket (Google Play developer)
 
 ## Pages
 - Home (all languages): ${ORIGIN}/ (English), ${ORIGIN}/de/, ${ORIGIN}/fr/, ${ORIGIN}/es/, ${ORIGIN}/it/, ${ORIGIN}/pt/, ${ORIGIN}/tr/, ${ORIGIN}/ja/, ${ORIGIN}/ko/, ${ORIGIN}/ar/, ${ORIGIN}/hi/

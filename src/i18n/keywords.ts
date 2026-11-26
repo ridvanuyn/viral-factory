@@ -137,7 +137,7 @@ export const keywordPages: Record<KeywordLocale, Record<KeywordTopicId, KeywordP
       ],
       faqs: [
         { q: 'Do I need editing software?', a: 'No — the video is generated, reviewed and exported inside the app; nothing extra to install.' },
-        { q: 'Can I post straight to my business accounts?', a: 'Yes — connect TikTok, Instagram or YouTube to schedule and publish, or use the assisted flow when a platform requires posting manually.' },
+        { q: 'Can I post straight to my business accounts?', a: 'The app saves the finished video to your phone and guides you through posting it to your TikTok, Instagram or YouTube account yourself.' },
       ],
       cta: 'Generate your first ad',
     },

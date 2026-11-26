@@ -64,7 +64,7 @@ export const ui: Record<Locale, Dict> = {
       heroTitleAccent: 'from one idea.',
       heroSub:
         'Viral Factory turns a prompt, a photo, or a reel you liked into ready-to-post short-form video and carousels for TikTok, Instagram and YouTube — no camera, no crew, no editing software.',
-      trust: 'iOS · 11 languages · post straight to TikTok, Instagram and YouTube',
+      trust: 'iOS and Android · 11 languages · export ready to post on TikTok, Instagram and YouTube',
       featuresH: 'Eight ways to start',
       featuresSub: 'Every studio follows the same simple flow: describe it, review it, post it.',
       features: [
@@ -82,24 +82,24 @@ export const ui: Record<Locale, Dict> = {
       workflow: [
         { name: '10 fresh hooks a day', description: 'Open the app to ten new hooks and ten formats every morning — tap one to start a project already halfway written.' },
         { name: 'Review before it renders', description: "Approve, edit or regenerate every scene's image before it becomes video, so nothing surprising reaches the final cut." },
-        { name: 'Post everywhere', description: "Schedule a finished post to TikTok, Instagram and YouTube, or get a tap-to-post assist when a platform doesn't allow direct publishing." },
+        { name: 'Post everywhere', description: "Save a finished post to your phone and get a guided hand-off for posting it to TikTok, Instagram or YouTube yourself." },
       ],
       howTitle: 'From idea to export, in three steps',
       howSub: 'The same flow behind every studio.',
       steps: [
         "Describe what you're making, or tap one of today's ready-made hooks.",
         'Review the storyboard and generated scenes — edit or regenerate anything before it becomes video.',
-        'Export a ready-to-post file, or schedule it straight to TikTok, Instagram or YouTube.',
+        'Export a ready-to-post file and post it to TikTok, Instagram or YouTube.',
       ],
       finalH: "Make today's post in the next five minutes.",
-      finalSub: 'Free to download. Generating content uses credits — subscribe for a monthly allowance or buy credits as you go.',
+      finalSub: 'Free to download. Generating content uses credits — subscribe (weekly, monthly or yearly) or buy credit packs as you go.',
     },
     faqHome: [
       { q: 'What is Viral Factory?', a: 'Viral Factory is an iOS app that turns a prompt, a photo, or a reel link into ready-to-post short-form content — faceless reels, UGC-style ads, swipe carousels, cinematic shorts, a consistent AI character, and face-in-scene cameos.' },
-      { q: 'Is Viral Factory free?', a: 'The app is free to download. Generating content uses credits: subscriptions include a monthly credit allowance, and you can also buy credit packs separately. Exact costs are shown in the app before you generate.' },
+      { q: 'Is Viral Factory free?', a: 'The app is free to download, but new users start with no credits. Generating content uses credits that come from a subscription (weekly, monthly or yearly) or from credit packs you can buy separately. Exact costs are shown in the app before you generate.' },
       { q: 'Do I need to show my face?', a: 'No — most studios (short video ads, swipe posts, cinematic shorts) never need a face at all. If you do want to appear, Cameo and the AI character studio are built for that, starting from a single reference photo you control.' },
       { q: 'Can I really remake a reel I saw somewhere else?', a: 'Yes — paste a link or upload a screen recording and Viral Factory rebuilds the structure, pacing and hook with your own product or message in place of the original.' },
-      { q: 'Can I post directly to TikTok, Instagram and YouTube?', a: "Yes — connect an account to schedule and publish automatically where the platform allows it, or use the built-in assisted flow: the app prepares the caption and media and hands off to the platform's own app when a direct API isn't available." },
+      { q: 'Can I post directly to TikTok, Instagram and YouTube?', a: "The app saves your finished video or carousel to your phone and walks you through posting it yourself: it prepares the caption and media and hands off to the platform's own app. We don't claim automatic posting to your accounts." },
       { q: 'What languages does the app support?', a: 'English, German, French, Spanish, Italian, Portuguese, Turkish, Japanese, Korean, Arabic and Hindi.' },
     ],
     footer: {

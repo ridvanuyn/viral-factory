@@ -19,8 +19,8 @@ export const BASE_PATH = '/viral-factory';
 /** Brand. */
 export const BRAND = {
   name: 'Viral Factory',
-  /** The App Store name ("Faceless Video: Viral Factory"); the short brand above stays in titles. */
-  appName: 'Faceless Video: Viral Factory',
+  /** The live App Store name ("AI Video Maker: Viral Factory"); the short brand above stays in titles. */
+  appName: 'AI Video Maker: Viral Factory',
   /** English fallback description — used for <meta description> defaults and JSON-LD. */
   description:
     'Viral Factory turns a prompt, a photo, or a reel you liked into ready-to-post short-form video and carousels for TikTok, Instagram and YouTube.',
@@ -30,15 +30,17 @@ export const BRAND = {
 };
 
 /**
- * App Store listing. The app is still in App Review and the listing 404s, so
- * `live` is false: badges read "Coming soon", the header CTA and smart-app
- * banner are hidden and nothing links to appStoreUrl. Flip `live` to true the
- * day the listing is public and every CTA links here again.
+ * App Store listing. iOS 1.0 went live on 2026-11-19 (listing verified
+ * 2026-11-26), so `live` is true: badges, the header CTA and the smart-app
+ * banner link to appStoreUrl. The Google Play listing is also live
+ * (verified 2026-11-26); its store title differs ("UGC Ad Maker: Viral Factory").
  */
 export const STORE = {
-  live: false,
+  live: true,
   appleAppId: '6790560948',
   appStoreUrl: 'https://apps.apple.com/app/id6790560948',
+  /** Google Play listing (package com.ridvanuyan.viralfactory). */
+  playStoreUrl: 'https://play.google.com/store/apps/details?id=com.ridvanuyan.viralfactory',
   /** Apple's standard EULA, which governs auto-renewable subscriptions. */
   eulaUrl: 'https://www.apple.com/legal/internet-services/itunes/dev/stdeula/',
 };

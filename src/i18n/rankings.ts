@@ -39,7 +39,7 @@ export const rankedApps: RankedApp[] = [
     ours: true,
     rating: null,
     ratingCount: null,
-    price: STORE.live ? 'Free' : 'Coming soon',
+    price: 'Free',
     minIos: null,
     url: STORE.appStoreUrl,
     bestFor: 'Posting short-form every day without filming — faceless reels, UGC-style ads and carousels from one idea',

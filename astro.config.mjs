@@ -24,6 +24,10 @@ export default defineConfig({
     sitemap({
       changefreq: 'weekly',
       priority: 0.7,
+      // /en/ pages stay published (store listings may link to them; GitHub
+      // Pages cannot redirect), but they duplicate the bare English pages,
+      // so keep them out of the sitemap. Their canonical is the bare URL.
+      filter: (page) => !page.includes('/viral-factory/en/'),
     }),
   ],
 });

@@ -1,13 +1,14 @@
 ---
-/** Google Play badge — links to the Play listing (same styling as AppStoreBadge). The repo has no Play badge artwork, so this is a text badge with the standard store wording. */
+/** Google Play badge — links to the Play listing once STORE.live (same gate as AppStoreBadge); until then a neutral, non-link "iOS and Android app" badge. The repo has no Play badge artwork, so this is a text badge with the standard store wording. */
 import { STORE } from '../config/site';
 interface Props { class?: string }
 const { class: className = '' } = Astro.props;
+const Tag = STORE.live ? 'a' : 'span';
 ---
-<a
-  href={STORE.playStoreUrl}
-  class:list={['inline-flex items-center gap-2.5 rounded-xl bg-ink px-4 py-2.5 text-bg transition-transform hover:scale-[1.02]', className]}
-  rel="noopener"
+<Tag
+  href={STORE.live ? STORE.playStoreUrl : undefined}
+  class:list={['inline-flex items-center gap-2.5 rounded-xl bg-ink px-4 py-2.5 text-bg', STORE.live ? 'transition-transform hover:scale-[1.02]' : 'opacity-80', className]}
+  rel={STORE.live ? 'noopener' : undefined}
 >
-  <span class="text-left leading-tight"><span class="block text-[10px] font-medium">Get it on</span><span class="block text-sm font-bold">Google Play</span></span>
-</a>
+  <span class="text-left leading-tight"><span class="block text-[10px] font-medium">{STORE.live ? 'Get it on' : 'Mobile app'}</span><span class="block text-sm font-bold">{STORE.live ? 'Google Play' : 'for iOS and Android'}</span></span>
+</Tag>

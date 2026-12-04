@@ -69,7 +69,10 @@ async function main() {
   });
   console.log(`IndexNow POST ${ENDPOINT} -> HTTP ${res.status} ${res.statusText}`);
   console.log(`submitted ${urls.length} URL(s)`);
-  if (!res.ok) process.exitCode = 1;
+  if (!res.ok) {
+    console.error(await res.text());
+    process.exitCode = 1;
+  }
 }
 
 main().catch((err) => {

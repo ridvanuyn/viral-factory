@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Faq from '../components/Faq.astro';
 import AppStoreBadge from '../components/AppStoreBadge.astro';
+import PlayStoreBadge from '../components/PlayStoreBadge.astro';
 import { type Locale } from '../config/site';
 import { t } from '../i18n';
 import { organizationLd, websiteLd, softwareAppLd, faqLd, howToLd } from '../lib/seo';
@@ -22,6 +23,7 @@ const jsonLd = [organizationLd(), websiteLd(), softwareAppLd(), howToLd(tr.home.
       <p class="mt-6 max-w-lg text-lg leading-relaxed text-ink-soft">{tr.home.heroSub}</p>
       <div class="mt-8 flex flex-wrap items-center gap-4">
         <AppStoreBadge class="px-5 py-3" />
+        <PlayStoreBadge class="px-5 py-3" />
         <a href="#features" class="btn-outline px-6 py-3 text-sm">{tr.home.featuresH}</a>
       </div>
       <p class="mt-6 text-sm text-ink-muted">{tr.home.trust}</p>
@@ -83,7 +85,7 @@ const jsonLd = [organizationLd(), websiteLd(), softwareAppLd(), howToLd(tr.home.
     <div class="rounded-card border border-line bg-bg-raised px-8 py-16 text-center md:py-20">
       <h2 class="mx-auto max-w-2xl font-display text-3xl font-extrabold md:text-5xl">{tr.home.finalH}</h2>
       <p class="mx-auto mt-4 max-w-md text-ink-soft">{tr.home.finalSub}</p>
-      <div class="mt-8 flex justify-center"><AppStoreBadge /></div>
+      <div class="mt-8 flex flex-wrap justify-center gap-4"><AppStoreBadge /><PlayStoreBadge /></div>
     </div>
   </section>
 </Base>

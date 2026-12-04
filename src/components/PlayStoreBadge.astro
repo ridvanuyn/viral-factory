@@ -1,0 +1,13 @@
+---
+/** Google Play badge — links to the Play listing (same styling as AppStoreBadge). The repo has no Play badge artwork, so this is a text badge with the standard store wording. */
+import { STORE } from '../config/site';
+interface Props { class?: string }
+const { class: className = '' } = Astro.props;
+---
+<a
+  href={STORE.playStoreUrl}
+  class:list={['inline-flex items-center gap-2.5 rounded-xl bg-ink px-4 py-2.5 text-bg transition-transform hover:scale-[1.02]', className]}
+  rel="noopener"
+>
+  <span class="text-left leading-tight"><span class="block text-[10px] font-medium">Get it on</span><span class="block text-sm font-bold">Google Play</span></span>
+</a>

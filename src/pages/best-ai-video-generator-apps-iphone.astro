@@ -18,7 +18,7 @@ import {
   pickByJob,
   rankingFaqs,
 } from '../i18n/rankings';
-import { faqLd, breadcrumbLd, itemListLd } from '../lib/seo';
+import { faqLd, breadcrumbLd, itemListLd, articleLd } from '../lib/seo';
 
 const lang = 'en' as const;
 const tr = t(lang);
@@ -40,6 +40,14 @@ const jsonLd = [
     rankedApps.map((a) => ({ name: a.name, url: a.ours ? new URL(home, SITE_URL).href : a.url })),
   ),
   faqLd(rankingFaqs),
+  // Dates are the page file's git history: first commit 2026-10-01, last commit 2026-11-27.
+  articleLd({
+    headline: title,
+    description,
+    path: lp(lang, RANKING_PATH),
+    datePublished: '2026-10-01',
+    dateModified: '2026-11-27',
+  }),
 ];
 ---
 <Base title={title} description={description} lang={lang} path={RANKING_PATH} jsonLd={jsonLd} altLocales={['en']} hideSwitcher>

@@ -26,7 +26,15 @@ const body = `# ${BRAND.name}
 - Terms of Use: ${ORIGIN}/terms/
 - Support (FAQ, contact): ${ORIGIN}/support/
 - Delete account and data: ${ORIGIN}/delete-account/
-- Topic guides (English, German, French, Spanish, Italian): faceless video generator, faceless Reels maker, UGC ad maker, AI video ad generator for small business, photo-to-video AI, AI carousel maker, TikTok hook ideas generator, AI character video
+- Topic guides (English):
+  - Faceless video generator: ${ORIGIN}/faceless-video-generator/
+  - Faceless Reels maker: ${ORIGIN}/faceless-reels-maker/
+  - UGC ad maker: ${ORIGIN}/ugc-ad-maker/
+  - AI video ad generator for small business: ${ORIGIN}/ai-video-ad-generator-for-small-business/
+  - Photo-to-video AI: ${ORIGIN}/photo-to-video-ai/
+  - AI carousel maker: ${ORIGIN}/ai-carousel-maker/
+  - TikTok hook ideas generator: ${ORIGIN}/tiktok-hook-ideas-generator/
+  - AI character video: ${ORIGIN}/ai-character-video/
 - Best AI video generator apps for iPhone (2026 comparison, English, App Store data dated): ${ORIGIN}/best-ai-video-generator-apps-iphone/
 
 ## Common questions

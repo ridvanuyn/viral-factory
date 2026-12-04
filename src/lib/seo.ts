@@ -51,8 +51,30 @@ export const softwareAppLd = () => ({
   applicationCategory: 'MultimediaApplication',
   description: BRAND.description,
   url: `${SITE_URL}${BASE_PATH}/`,
-  ...(STORE.live ? { sameAs: [STORE.appStoreUrl] } : {}),
+  ...(STORE.live ? { sameAs: [STORE.appStoreUrl, STORE.playStoreUrl] } : {}),
 });
+
+/** A dated article (comparison/guide pages). Dates come from the page file's git history. */
+export const articleLd = (opts: {
+  headline: string;
+  description: string;
+  path: string;
+  datePublished: string;
+  dateModified: string;
+}) => {
+  const org = { '@type': 'Organization', name: BRAND.name, url: `${SITE_URL}${BASE_PATH}/` };
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: opts.headline,
+    description: opts.description,
+    mainEntityOfPage: new URL(opts.path, SITE_URL).href,
+    datePublished: opts.datePublished,
+    dateModified: opts.dateModified,
+    author: org,
+    publisher: { ...org, logo: { '@type': 'ImageObject', url: `${SITE_URL}${BASE_PATH}/icon-512.png` } },
+  };
+};
 
 export const breadcrumbLd = (items: { name: string; path: string }[]) => ({
   '@context': 'https://schema.org',
